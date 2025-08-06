@@ -1,0 +1,372 @@
+.title{
+	font-size: 42px;
+	font-family: 'Amiri',serif;
+	color: #c1272d;
+	font-weight: 720; /* Adjust based on the weight you want */
+    font-stretch: ultra-condensed;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    font-size: 32px;
+    font-family: 'Amiri',serif;
+    color: #c1272d;
+    font-weight: 600; /* Adjust based on the weight you want */
+    font-stretch: ultra-condensed;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fafaf6;
+}
+
+header {
+    display: flex;
+    align-items: center; /* Vertically center align items */
+    justify-content: space-between; /* Distribute space between items */
+    padding: 10px; /* Add padding to the header */
+    background-color: #00f; /* Optional: background color for header */
+    position: sticky;
+    top: 0;
+    background: rgba(243, 245, 162, 0.75);
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links {
+    display: flex;
+    gap: 100px;
+    margin-left: 50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black; /* Non-hover text color */
+    position: relative;
+    padding: 10px;
+    display: inline-block; /* Ensure the box fits around the text */
+    transition: color 0.3s ease; /* Smooth text color transition */
+}
+
+/* Box appearance on hover */
+.nav-links a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(100% - 35px); /* Move the box 10px below the original position */
+    width: 100%;
+    height: 75%;
+    background-color: #b8544b50;
+    border: 1px solid #b1171d; /* Border color */
+    border-radius: 4px; /* Rounded corners */
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: scaleY(0); /* Initial scale */
+    transform-origin: bottom;
+    z-index: -1; /* Place it behind the text */
+}
+
+/* Show the box and change text color on hover */
+.nav-links a:hover::before {
+    opacity: 1;
+    transform: scaleY(1); /* Scale to full height */
+}
+
+.nav-links a:hover {
+    color: #c1272d; /* Hover text color */
+}
+
+/* General styling for nav links */
+.nav-links a {
+    text-decoration: none; /* Remove default underline */
+    color: black; /* Text color */
+    padding: 10px; /* Space around the text */
+    display: inline-block; /* Make padding work properly */
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    position: relative; /* Ensure the pseudo-element is positioned relative to the link */
+    color: #c1272d; /* Change text color on hover */
+    transform: scale(1.07);
+}
+
+/* Underline effect */
+.nav-links a:hover::after {
+    content: ''; /* Empty content for the pseudo-element */
+    position: absolute; /* Absolute positioning for the underline */
+    left: 0; /* Align with the start of the text */
+    bottom: -2px; /* Position slightly below the text */
+    width: 100%; /* Span the full width of the text */
+    height: 2px; /* Height of the underline */
+    background-color: ##bc2228; /* Color of the underline */
+}
+
+.box {
+    border: 3px solid #0e0e0e;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.51);
+    text-align: center;
+}
+
+.breif-info{
+    margin:20px;
+}
+
+.g-info{
+    margin-right:215px;
+    text-align: left;
+    margin-left: 200px;
+}
+
+.g-info img{
+    position: absolute;
+    left: -720px; /* Start off-screen */
+    width: 630px;
+    transition: left 1s ease;
+    top: 1150px;
+    border: 3px solid #0e0e0e;
+    border-radius: 10px;
+}
+
+.g-info button{
+    background-color: #006233; /* Original button color */
+    color: white; /* Text color */
+    padding: 15px 32px; /* Padding */
+    text-align: center; /* Center text */
+    text-decoration: none; /* No underline */
+    display: inline-block; /* Inline block element */
+    font-size: 16px; /* Font size */
+    margin: 4px 2px; /* Margin */
+    cursor: pointer; /* Pointer cursor on hover */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    transition: background-color 0.3s;
+}
+
+.g-info button:hover {
+    background-color: #b1171d; /* Hover color */
+}
+
+
+
+.visit{
+    margin: 20px;
+}
+
+.meknes{
+    margin: 20px;
+}
+
+.meknes img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 560px;
+    height: auto;
+}
+
+.Marrakesh{
+    margin: 20px;
+}
+
+.Marrakesh img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 560px;
+    height: auto;
+}
+
+.Chefchaouen{
+    margin: 20px;
+}
+
+.Chefchaouen img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 560px;
+    height: auto;
+}
+
+.casa{
+    margin: 20px;
+}
+
+.casa img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 570px;
+    height: auto;
+}
+
+.worldCup{
+    margin: 20px;
+}
+
+
+.worldCup img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 480px;
+    height: auto;
+}
+
+.Fifa{
+    margin: 20px;
+}
+
+.Fifa img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 570px;
+    height: auto;
+}
+
+.OK{
+    margin: 20px;
+}
+
+.OK img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 570px;
+    height: auto;
+}
+
+.olympic{
+    margin: 20px;
+}
+
+.olympic img{
+   border: 3px solid #0e0e0e;
+    border-radius: 10px;
+    width: 570px;
+    height: auto;
+}
+
+.eH{
+    margin: 20px;
+}
+
+
+
+.row {
+  display: flex;
+  justify-content: space-between; /* Adjust alignment as needed */
+}
+
+/* Each item in the row */
+.column {
+  flex: 1; /* Adjusts the width of each item */
+  margin: 0 10px; /* Optional: space between items */
+}
+
+.map{
+    margin:20px ;
+}
+
+.map img{
+  width: 600px;
+  height: auto;
+}
+
+.town{
+    margin:20px ;
+}
+
+.town img{
+  width: 560px;
+  height: auto;
+  border: 3px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+.preI{
+    margin:20px ;
+}
+
+.preI img{
+  width: 560px;
+  height: auto;
+  border: 3px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+.eH img{
+  width: 560px;
+  height: auto;
+  border: 3px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+.preH{
+    margin:20px ;
+}
+
+.preH img{
+  width: 560px;
+  height: auto;
+  border: 3px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+.FSP{
+    margin:20px ;
+}
+
+.FSP img{
+  width: 560px;
+  height: auto;
+  border: 3px solid #0e0e0e;
+  border-radius: 2px;
+}
+
+footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+
+
+/* Hero Video CSS */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full height of the viewport */
+    overflow: hidden;
+}
+
+.hero iframe {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none; /* Disable interaction with the iframe */
+}
+
+/* Overlay Content */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    z-index: 2;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="keywords" content="Morocco, Maghribi, Sahara">
+	<meta name="desciption" content="A website about the country of Morocco">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+	<link rel="stylesheet" href= "Morocco.css">
+    <title>Morocco, Africa</title>
+</head>
+<body>
+	<header>
+		<span class="subtitle">
+		Morocco, <q>The Western Kingdom</q>
+	    </span>
+	    </p>
+		<nav>
+			<div class="nav-links">
+               <a href="CountryofMorocco.html">Home Page</a>
+               <a href="PlacesToVisit.html">Places to Visit</a>
+               <a href="MoroccoHistory.html">History</a>
+               <a href="MoroccanSport.html">Sports</a>
+            </div>
+		</nav>
+		<hr />
+	</header>
+	<div class="hero">
+        <iframe 
+            src="https://www.youtube.com/embed/OycYHUdAWfQ?autoplay=1&mute=1&loop=1&playlist=OycYHUdAWfQ&controls=0&modestbranding=1&showinfo=0&fs=0"
+            title="YouTube hero video" 
+            frameborder="0" 
+            allow="autoplay; encrypted-media" 
+            allowfullscreen>
+        </iframe>
+
+        <div class="hero-content">
+            <h2>Welcome to Morocco</h2>
+            <p>Your Journey Starts Here</p>
+        </div>
+    </div>
+	<hr>
+	<div class="row">
+	  <div class="column">
+	   <div class="box breif-info">
+		<h3>What is Morocco?</h3>
+		<p>
+          Morocco, officially the Kingdom of Morocco, is located in the Maghreb region of North Africa. It overlooks the Mediterranean Sea to the north and the Atlantic Ocean to the west, with land borders to the east and the disputed territory of Western Sahara to the south. The country also claims the Spanish exclaves of Ceuta, Melilla and Peñón de Vélez de la Gomera, along with several small Spanish-controlled islands off its coast. It has a population of approximately 37 million. Islam is the official and predominant religion. The culture is a blend of Arab, Berber, African and European influences. The capital is Rabat, while the largest city is Casablanca.</p>
+          <p>
+          	Morocco is renowned for its diverse landscapes, ranging from the Sahara Desert to the rugged Atlas Mountains and beautiful coastline. Its cities, like Marrakech and Fes, are famous for their rich history, vibrant souks and stunning architecture, reflecting a blend of various cultural influences. The country is also known for its delicious cuisine, which features spices, fresh ingredients and traditional dishes like tagine and couscous. With its unique blend of natural beauty and cultural heritage, Morocco offers an unforgettable experience for travelers.
+          </p>
+	   </div>
+	  </div>
+	  <div class="column">
+	  	<div class="map">
+	  	  <img src="https://cdn.britannica.com/48/3048-050-6746465C/features-Morocco.jpg">
+	    </div>
+	  </div>
+	</div>
+	<div class="box g-info">
+		General Information
+		<ul>
+			<li> Official Name &#58; االمملكة المغربية	(Kingdom of Morocco)</li>
+			<li> Capital City &#58; Rabat</li>
+			<li> Biggest City &#58; Casablanca </li>
+			<li> Estimated Population &#58; 37.46 milllion </li>
+			<li> Currency &#58; Moroccan Dirham </li>
+			<li> Current King &#58; King Mohammed VI (Since 23 July 1999) </li>
+			<li> Major Religion &#58; Sunni Islam (99.23%) </li>
+			<li> Date of Independence &#58; March 2 1956 from France </li>
+			<li> Major Languages &#58; 
+				<ul>
+					<li> Arabic (92%)</li>
+					<li> Berber Languages (35%) </li>
+					<li> French (33%) </li>
+				</ul>
+			</li>
+		</ul>
+		<button id="glideButton">Flag of Morocco</button>
+        <img id="image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/188px-Flag_of_Morocco.svg.png" alt="Flag of morocco">
+
+
+	</div>
+	<footer>
+		&copy;2024 Morocco All Rights Reserved 
+		<h4> Last Modified &#58; <pre id="update"></pre>
+	</footer>
+	<script>
+    const button = document.getElementById('glideButton');
+    const image = document.getElementById('image');
+
+    button.addEventListener('click', () => {
+        // Glide to the center
+        const windowWidth = window.innerWidth;
+        const imageWidth = 720; // Width of the image
+        const centerPosition = (windowWidth - imageWidth) / 2; // Calculate center position
+
+        image.style.left = `${centerPosition}px`; // Set the position to center
+
+        // After 5 seconds, glide back to the left
+        setTimeout(() => {
+            image.style.left = '-720px';
+        }, 4520);
+    });
+
+    function clr(){
+        document.body.classList.toggle("dark-mode");
+    }
+    document.getElementById("update").innerHTML = document.lastModified;
+    </script>
+</body>
+</html>
